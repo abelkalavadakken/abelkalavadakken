@@ -2,7 +2,7 @@
 
 # Abel Kalavadakken
 
-**Senior C++ Developer | Performance Systems Engineer | Financial Infrastructure**  
+**Senior C++ Engineer | GPU Inference & Low-Latency Systems**  
 Currently building ultra-low-latency systems and modular HFT infrastructure inspired by enterprise-grade trading platforms.
 
 Checkout my studio: www.dunestack.xyz
@@ -11,7 +11,7 @@ Checkout my studio: www.dunestack.xyz
 
 ## 🛠️ Top Skills & Tech Stack
 
-- **Core Languages:** C++17/20, Python, Bash
+- **Core Languages:** C++17/20, Python, Bash, CUDA, TensorRT, Metal
 - **Performance Engineering:** Lock-free queues, custom allocators, memory pools, perf, gdb, valgrind
 - **Trading Systems:** Market data feed handlers, order book simulators, signal-execution engines
 - **Infrastructure & Tools:** CMake, Docker, ZeroMQ, Kafka, Protobuf, Redis, ClickHouse, GitHub Actions
