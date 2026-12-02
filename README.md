@@ -5,7 +5,6 @@
 **Senior C++ Engineer | GPU Inference & Low-Latency Systems**  
 Currently building ultra-low-latency systems and modular HFT infrastructure inspired by enterprise-grade trading platforms.
 
-Checkout my studio: www.dunestack.xyz
 
 ---
 
